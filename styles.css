@@ -776,6 +776,14 @@ a {
   gap: 18px;
 }
 
+.project-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.section-heading + .further-heading {
+  margin-top: 8px;
+}
+
 .project-card {
   min-height: 420px;
   padding: 28px;
